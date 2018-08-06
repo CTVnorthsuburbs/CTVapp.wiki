@@ -4,7 +4,6 @@ Jump in head first.
 
 You will learn a lot more and get more done.
 
-I (roon5086), Recommend watching a couple youtube videos. Following them along build a basic app. Build it with them.
+I [croon5086](https://github.com/croon5086), Recommend watching a couple youtube videos. Following them along build a basic app. Build it with them.
 
 Then get started poking around this CTV app.
-

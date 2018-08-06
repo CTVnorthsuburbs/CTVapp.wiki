@@ -12,3 +12,8 @@ Important for seeing what is wrong/ what needs to be updated.
 Easy way to look for code. 
 
 Basically a ctrl f for the entire project.
+
+## Solid line top and bottom with dashes in the middle
+Shows CPU, Memory, Disk, and Network Usage.
+
+Look at this to see if there are any memory leaks while you are on the app.

@@ -11,4 +11,4 @@ Important for seeing what is wrong/ what needs to be updated.
 ## Magnifying glass Image
 Easy way to look for code. 
 
-Basically a giant ctrl f
+Basically a ctrl f for the entire project.

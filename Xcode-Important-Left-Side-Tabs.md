@@ -7,3 +7,8 @@ Can put files into groups/folders to organize the code. (This does not change ho
 Shows Runtime and BuildTime Errors
    
 Important for seeing what is wrong/ what needs to be updated.
+
+## Magnifying glass Image
+Easy way to look for code. 
+
+Basically a giant ctrl f

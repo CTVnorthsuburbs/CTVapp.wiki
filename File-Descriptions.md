@@ -16,18 +16,12 @@
 This folder contains everything for the app. Everything is in here.
 Do not know why HalfTunes is the name, but that is the name given on the old version so kept it.
 
-  #### Assets.xcassets
-    -contains all the pictures/images for the app
-  #### Gloss 
-    - Not sure what these files are for
-    -Something to do with xcode. Would not spend to much time looking at it.
-  #### coredata
-    - Not sure what these files are for
-    -Something to do with xcode. Would not spend to much time looking at it.
-  #### masterdetailsample
-    - Not sure what these files are for
-    -Something to do with xcode. Would not spend to much time looking at it.
-  #### All the rest of the Files in HalfTunes
+List of files in HalfTunes folder
+
+    Assets.xcassets folder
+    Gloss folder
+    coredata folder
+    masterdetailsample folder
     AboutViewController
     Alamofire.h
     Alamofire.swift

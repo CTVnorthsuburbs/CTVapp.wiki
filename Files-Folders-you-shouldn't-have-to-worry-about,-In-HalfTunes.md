@@ -1,3 +1,5 @@
+You should not have to worry about or touch theses files that are in HalfTunes
+
 * Gloss folder
 * coredata folder
 * masterdetailsample folder

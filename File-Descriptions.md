@@ -1,16 +1,16 @@
 ## FILE DESCRIPTIONS
 
 ### ScreenShots for App Store
--Screenshot .png's for the app store
+Screenshot .png's for the app store
 
 ### CTV App.xcodeproj.zip
--This is what you use to open up the xcode project
+This is what you use to open up the xcode project
 
 ### Model.xcdatamodeld.zip
--some xcode stuff( do not need to worry about it)
+some xcode stuff( do not need to worry about it)
 
 ### READ.md
--This file you are reading right now!
+This file you are reading right now!
 
 ### HalfTunes folder
 This folder contains everything for the app. Everything is in here.

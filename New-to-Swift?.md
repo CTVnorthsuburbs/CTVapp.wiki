@@ -1,0 +1,10 @@
+Do not spent to much time learning the basics of swift.
+
+Jump in head first.
+
+You will learn a lot more and get more done.
+
+Recommend watching a couple youtube videos. Following them along build a basic app. Build it with them.
+
+Then get started poking around this CTV app.
+
